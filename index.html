@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIE GACOAN</title>
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet">
+
+    <!-- feather icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- my style -->
+     <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- navbar start -->
+     <nav class="navbar">
+        <a href="#" class="navbar-logo">MIE <span>GACOAN</span></a>
+
+        <div class="navbar-nav">
+            <a href="#home">HOME</a>
+            <a href="#about">TENTANG KAMI</a>
+            <a href="#menu">MENU</a>
+            <a href="#products">PRODUK</a>
+            <a href="#contact">KONTAK</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="#" id="search-button"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+
+        <!-- search form -->
+         <div class="search-form">
+            <input type="search" id="search-box" placeholder="search here...">
+            <label for="search-box"><i data-feather="search"></i></label>
+         </div>
+         <!-- Search Form End -->
+
+        <!-- shopping cart start -->
+         <div class="shopping-cart">
+            <div class="cart-item">
+                <img src="image/miesuit.webp" alt="Product 1">
+               <div class="item-detail">
+                   <h3>Mie Suit</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/miehompimpa.webp" alt="Product 2">
+               <div class="item-detail">
+                   <h3>Mie Hompimpa</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/miegacoan.webp" alt="Product 3">
+               <div class="item-detail">
+                   <h3>Mie Gacoan</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/siomay.jpg" alt="Product 4">
+               <div class="item-detail">
+                   <h3>Siomay</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/udangkeju.jpg" alt="Product 5">
+               <div class="item-detail">
+                   <h3>Udang Keju</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/lumpiaudang.jpg" alt="Product 6">
+               <div class="item-detail">
+                   <h3>Lumpia Udang</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/udangrambutan.jpg" alt="Product 7">
+               <div class="item-detail">
+                   <h3>Udang Rambutan</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/pangsit.jpg" alt="Product 8">
+               <div class="item-detail">
+                   <h3>Pangsit</h3>
+                   <div class="item-price">IDR 15k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/gobaksodor.jpg" alt="Product 9">
+               <div class="item-detail">
+                   <h3>Es Gobak Sodor</h3>
+                   <div class="item-price">IDR 13k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/greentea.jpg" alt="Product 10">
+               <div class="item-detail">
+                   <h3>Thai Green Tea</h3>
+                   <div class="item-price">IDR 11k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/thaitea.jpeg" alt="Product 11">
+               <div class="item-detail">
+                   <h3>Thai Tea</h3>
+                   <div class="item-price">IDR 11k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/lemontea.webp" alt="Product 12">
+               <div class="item-detail">
+                   <h3>Lemon Tea</h3>
+                   <div class="item-price">IDR 9k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/tea.jpg" alt="Product 13">
+               <div class="item-detail">
+                   <h3>Tea</h3>
+                   <div class="item-price">IDR 6k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+            <div class="cart-item">
+                <img src="image/orange.jpg" alt="Product 14">
+               <div class="item-detail">
+                   <h3>Orange</h3>
+                   <div class="item-price">IDR 7k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+            </div>
+             <div class="cart-item">
+                <img src="image/milo.jpg" alt="Product 15">
+               <div class="item-detail">
+                   <h3>Milo</h3>
+                   <div class="item-price">IDR 8k</div>
+               </div>
+               <i data-feather="trash-2" class="remove-item"></i>
+         </div>
+     </nav>
+
+    <!-- Hero Section start -->
+<section class="hero" id="home">
+  <div class="mask-content">
+    <main class="content">
+      <h1>Mie Pedas No 1 di <span>Indonesia</span></h1>
+      <p>Selamat Datang di Mie Gacoan, Mie Pedas No 1 di Indonesia</p>
+      <a href="#" class="cta">Beli</a>
+    </main>
+  </div>
+</section>
+<!-- Hero Section end -->
+
+<!-- About Section start -->
+<section id="about" class="about">
+  <h2> <span>Tentang</span> Mie Gacoan</h2>
+  <div class="row">
+      <div class="about-img">
+        <img src="image/tentangkami.jpg" alt="Tentang Kami">
+    </div>
+    <div class="content">
+      <h3>Kenapa Memilih Mie Gacoan?</h3>
+      <p>Mie Gacoan adalah restoran mie pedas favorit dengan harga ramah kantong untuk semua kalangan di Indonesia.</p>
+      <p>Level pedas bisa disesuaikan selera anda dengan tempat nyaman dan cocok buat nongkrong bersama.</p>
+    </div>
+  </div>
+</section>
+<!-- About Section end -->
+
+<!-- Menu Section start -->
+    <section id="menu" class="menu">
+      <h2><span>Menu</span> Kami</h2>
+      <p>Mie dan dimsum yang beragam dengan rasa khas bikin ketagihan :</p>
+      <div class="row">
+        <div class="menu-card">
+          <img src="image/miesuit.webp" alt="Mie Suit" class="menu-card-img" />
+          <h3 class="menu-card-title">Mie Suit</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/miehompimpa.webp" alt="Mie Hompimpa" class="menu-card-img" />
+          <h3 class="menu-card-title">Mie Hompimpa</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/miegacoan.webp" alt="Mie Gacoan" class="menu-card-img" />
+          <h3 class="menu-card-title">Mie Gacoan</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/siomay.jpg" alt="Siomay" class="menu-card-img" />
+          <h3 class="menu-card-title">Siomay</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/udangkeju.jpg" alt="Udang Keju" class="menu-card-img" />
+          <h3 class="menu-card-title">Udang Keju</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/lumpiaudang.jpg" alt="Lumpia Udang" class="menu-card-img" />
+          <h3 class="menu-card-title">Lumpia Udang</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/udangrambutan.jpg" alt="Udang Rambutan" class="menu-card-img" />
+          <h3 class="menu-card-title">Udang Rambutan</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/pangsit.jpg" alt="Pangsit" class="menu-card-img" />
+          <h3 class="menu-card-title">Pangsit</h3>
+          <p class="menu-card-price">IDR 15K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/gobaksodor.jpg" alt="Es Gobak Sodor" class="menu-card-img" />
+          <h3 class="menu-card-title">Es Gobak Sodor</h3>
+          <p class="menu-card-price">IDR 13K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/greentea.jpg" alt="Thai Green Tea" class="menu-card-img" />
+          <h3 class="menu-card-title">Thai Green Tea</h3>
+          <p class="menu-card-price">IDR 11K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/thaitea.jpeg" alt="Thai Tea" class="menu-card-img" />
+          <h3 class="menu-card-title">Thai Tea</h3>
+          <p class="menu-card-price">IDR 11K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/lemontea.webp" alt="Lemon Tea" class="menu-card-img" />
+          <h3 class="menu-card-title">Lemon Tea</h3>
+          <p class="menu-card-price">IDR 9K</p>
+        </div>
+        <div class="menu-card">
+          <img src="image/tea.jpg" alt="Tea" class="menu-card-img" />
+          <h3 class="menu-card-title">Tea</h3>
+          <p class="menu-card-price">IDR 6K</p>
+          </div>
+        <div class="menu-card">
+          <img src="image/orange.jpg" alt="Orange" class="menu-card-img" />
+          <h3 class="menu-card-title">Orange</h3>
+          <p class="menu-card-price">IDR 7K</p>
+          </div>
+        <div class="menu-card">
+          <img src="image/milo.jpg" alt="Milo" class="menu-card-img" />
+          <h3 class="menu-card-title">Milo</h3>
+          <p class="menu-card-price">IDR 8K</p>
+      </div>
+    </section>
+    <!-- Menu Section end -->
+
+  <!-- Products Section start -->
+<section class="products" id="products">
+  <h2><span>Produk Favorit</span></h2>
+  <p>Produk favorit yang paling banyak dipilih pelanggan, dibuat dengan cita rasa khas yang selalu bikin ketagihan.</p>
+
+  <div class="row">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="product-icons">
+        <a href="#"><i data-feather="shopping-cart"></i></a>
+        <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+      </div>
+      <div class="product-image">
+        <img src="image/miegacoan.webp" alt="Product 1">
+      </div>
+      <div class="product-content">
+        <h3>Mie Gacoan</h3>
+        <div class="product-stars">
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+        </div>
+        <div class="product-price">IDR 15K <span></span></div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="product-icons">
+        <a href="#"><i data-feather="shopping-cart"></i></a>
+        <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+      </div>
+      <div class="product-image">
+        <img src="image/udangkeju.jpg" alt="Product 2">
+      </div>
+      <div class="product-content">
+        <h3>Udang Keju</h3>
+        <div class="product-stars">
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+        </div>
+        <div class="product-price">IDR 15K <span></span></div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="product-icons">
+        <a href="#"><i data-feather="shopping-cart"></i></a>
+        <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+      </div>
+      <div class="product-image">
+        <img src="image/lumpiaudang.jpg" alt="Product 3">
+      </div>
+      <div class="product-content">
+        <h3>Lumpia Udang</h3>
+        <div class="product-stars">
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+        </div>
+        <div class="product-price">IDR 15K <span></span></div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <div class="product-icons">
+        <a href="#"><i data-feather="shopping-cart"></i></a>
+        <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+      </div>
+      <div class="product-image">
+        <img src="image/gobaksodor.jpg" alt="Product 4">
+      </div>
+      <div class="product-content">
+        <h3>Es Gobak Sodor</h3>
+        <div class="product-stars">
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+          <i data-feather="star" class="star-full"></i>
+        </div>
+        <div class="product-price">IDR 13K <span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Products Section end -->
+
+  <!-- Contact Section start -->
+  <section id="contact" class="contact">
+    <h2><span>Kontak</span> Kami</h2>
+    <p>Ada Pertanyaan? Jangan Ragu Untuk Hubungi Kami.
+    </p>
+    <div class="row">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.130771807153!2d109.12464597356478!3d-6.874931167265039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6fb9db9bd8f6a9%3A0x2d361b1ec62c5d76!2sMie%20Gacoan%20Tegal!5e0!3m2!1sid!2sid!4v1763199077295!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <form action="">
+        <div class="input-group">
+          <i data-feather="user"></i>
+          <input type="text" placeholder="Nama">
+        </div>
+        <div class="input-group">
+          <i data-feather="mail"></i>
+          <input type="text" placeholder="Email">
+        </div>
+        <div class="input-group">
+          <i data-feather="phone"></i>
+          <input type="text" placeholder="Phone">
+        </div>
+        <button type="submit" class="btn">Kirim Pesan</button>
+      </form>
+
+    </div>
+  </section>
+  <!-- Contact Section end -->
+
+  <!-- Footer start -->
+  <footer>
+    <div class="socials">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang Kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="">Mie Gacoan</a>. | &copy; 2025.</p>
+    </div>
+  </footer>
+  <!-- Footer end -->
+
+    <!-- feather icon -->
+      <script>
+      feather.replace()</script>
+    <!-- my javaSrcipt -->
+     <script src="js/script.js"></script>
+</body>
+</html>
